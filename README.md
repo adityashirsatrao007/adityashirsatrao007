@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Open+Source+Contributor;ML+%26+Cybersecurity+Enthusiast;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=620&lines=AI+Full-Stack+Engineer;Model+%E2%86%92+Eval+%E2%86%92+API+%E2%86%92+Interface;Indic+NLP+%26+ASR+Evaluation;Internship+Jan%E2%80%93Jun+2027" alt="Typing SVG" />
 
 <br/>
 
@@ -22,31 +22,30 @@
     <td width="55%" valign="top">
       <h3>🚀 About Me</h3>
       <p>
-        I'm <b>Aditya Shirsatrao</b>, a passionate Full Stack Developer, Machine Learning Enthusiast, and Cybersecurity researcher from Solapur, India 🇮🇳.
+        <b>AI full-stack engineer</b>: I build the model, the API and the interface, and the evaluations that keep them honest. Final-year B.Tech (AI & Data Science), CGPA 8.3, from Solapur, India 🇮🇳.
       </p>
       <ul>
-        <li>💻 <b>Focus</b>: Full Stack (React, Next.js, Node, Express, Mongo/Postgres), AI/ML (PyTorch, TensorFlow, BERT) & Cybersecurity</li>
-        <li>🔒 <b>Current Work</b>: SOC Dashboards, SOAR pipelines, SentinelX Threat Intel — phishing/scam detection at scale</li>
-        <li>🧠 <b>Research</b>: Multilingual BERT Sentiment Analysis — <i>IEEE ICCTWC 2026</i> publication</li>
-        <li>🌍 <b>Open Source</b>: merged into <b>stanfordnlp/dspy</b>, <b>sarvamai/sarvam-ai-cookbook</b>, <b>hiero-ledger</b> and <b>FINOS/FDC3</b> — 102 PRs merged, 96 of them outside my own repos</li>
-        <li>⚡ <b>Strengths</b>: Automation workflows, CLI tools, data pipelines (Kafka/Spark/Airflow), FinTech low-latency systems</li>
+        <li>🧩 <b>How I work</b>: PyTorch / Hugging Face model → evaluation harness → FastAPI service → Docker → React interface. Every number I publish is reproducible from a committed script.</li>
+        <li>🧠 <b>Research</b>: two IEEE Xplore papers — multilingual BERT sentiment (ICCTWC 2026) and StyleSense, a MobileNet fashion recommender (ICNGWCET 2026).</li>
+        <li>🌍 <b>Open source</b>: merged into <b>stanfordnlp/dspy</b> (clearer teleprompt error), <b>sarvamai/sarvam-ai-cookbook</b> (CI reporting on fork PRs) and <b>hiero-ledger/hiero-sdk-python</b> (unit tests for crypto_utils).</li>
+        <li>🎯 <b>Interests</b>: Indic NLP, retrieval and ASR evaluation, document intelligence, LLM systems.</li>
       </ul>
     </td>
     <td width="45%" valign="top">
       <h3>📬 Open to Opportunities</h3>
-      <p><b>Seeking:</b> Full-Stack / ML / Security roles — Intern, Freelance, Full-time</p>
+      <p><b>Seeking:</b> a 6-month AI/ML or full-stack internship, <b>Jan–Jun 2027</b>. Open to relocation across India.</p>
       <p>
-        <a href="https://bento.me/adityashirsatrao007"><img src="https://img.shields.io/badge/Portfolio-bento.me-6E40C9?style=for-the-badge&logo=safari&logoColor=white" /></a><br/>
+        <a href="https://adityashirsatrao007.github.io/"><img src="https://img.shields.io/badge/Portfolio-adityashirsatrao007.github.io-6E40C9?style=for-the-badge&logo=safari&logoColor=white" /></a><br/>
         <a href="https://www.linkedin.com/in/adityashirsatrao/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
         <a href="mailto:adityashirsatrao007@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a><br/>
+        <a href="https://adityashirsatrao007.github.io/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2F6FEB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
         <a href="https://leetcode.com/adityashirsatrao007"><img src="https://img.shields.io/badge/LeetCode-adityashirsatrao007-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-        <a href="https://www.hackerrank.com/adityashirsatrao007"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
       </p>
       <p>
         <img src="https://img.shields.io/badge/Solapur,_India-007ACC?style=flat&logo=googlemaps&logoColor=white" />
-        <img src="https://img.shields.io/badge/Available_Now-00C853?style=flat" />
+        <img src="https://img.shields.io/badge/Internship_Jan--Jun_2027-00C853?style=flat" />
       </p>
-      <p><i>Freelance: Data/AI, Web, Design, Writing</i></p>
+      <p><i>Also open to freelance data/AI work.</i></p>
     </td>
   </tr>
 </table>
@@ -84,8 +83,9 @@
 
 | | |
 |---|---|
+| <b>📅 Available</b> | <b>Jan–Jun 2027</b> — 6-month internship · open to relocation across India |
 | <b>🏆 Wins</b> | <a href="https://github.com/adityashirsatrao007/ai-threat-detection">SentinelX</a> <b>1st Place</b> Hack to Future 3.0 (600+ teams) · <a href="https://github.com/adityashirsatrao007/tracelify-sdk">Tracelify SDK</a> <b>1st Runner-Up</b> Orchathon 2K26 (800+ teams) |
-| <b>📄 Publication</b> | <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bgJ-5ZsAAAAJ&citation_for_view=bgJ-5ZsAAAAJ:u5HHmVD_uO8C">BERT Multilingual Sentiment Analysis</a> — <i>IEEE ICCTWC 2026</i> |
+| <b>📄 Publications</b> | <a href="https://doi.org/10.1109/ICCTWC68241.2026.11583557">Multilingual BERT sentiment analysis</a> — <i>IEEE ICCTWC 2026</i> · <a href="https://doi.org/10.1109/ICNGWCET70105.2026.11800325">StyleSense (MobileNet fashion recommender)</a> — <i>IEEE ICNGWCET 2026</i> |
 | <b>⚡ Performance</b> | <a href="https://github.com/adityashirsatrao007/order-matching-engine">Order Matching Engine <b>1.3 µs/order</b> (~800K/sec, single-threaded)</a> · <a href="https://github.com/adityashirsatrao007/indic-rag-evals">RAG <b>eval harness</b> (Recall@k / MRR)</a> · <a href="https://github.com/adityashirsatrao007/sarvam-asr-benchmark">Indian ASR <b>WER 0.090</b> (16 real clips)</a> · <a href="https://github.com/adityashirsatrao007/real-time-clickstream">Clickstream — throughput &amp; p99 via --benchmark</a> |
 | <b>🌍 Open Source</b> | <a href="https://github.com/search?q=author%3Aadityashirsatrao007+type%3Apr+is%3Amerged">102 merged PRs (96 external)</a> · 58 external repos · 35 maintainers |
 | <b>🧪 Evaluation Harnesses</b> | <a href="https://github.com/adityashirsatrao007/voice-agent-regression">voice-agent-regression</a> (prompt CI gate) · <a href="https://github.com/adityashirsatrao007/sarvam-asr-benchmark">sarvam-asr-benchmark</a> (live WER vs Sarvam API) · <a href="https://github.com/adityashirsatrao007/indic-rag-evals">indic-rag-evals</a> · <a href="https://github.com/adityashirsatrao007/sarvam-vision-doc-extract">sarvam-vision-doc-extract</a> · 497 tests |
@@ -95,7 +95,8 @@
 
 | Type | Details |
 |------|---------|
-| <b>📄 IEEE ICCTWC 2026</b> | <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bgJ-5ZsAAAAJ&citation_for_view=bgJ-5ZsAAAAJ:u5HHmVD_uO8C"><b>BERT Multilingual Sentiment Analysis</b></a> · Co-author · EN + Hindi NLP |
+| <b>📄 IEEE ICCTWC 2026</b> | <a href="https://doi.org/10.1109/ICCTWC68241.2026.11583557"><b>Deep Multilingual Sentiment Analysis using Uncased BERT Representations</b></a> · Co-author · published on IEEE Xplore |
+| <b>📄 IEEE ICNGWCET 2026</b> | <a href="https://doi.org/10.1109/ICNGWCET70105.2026.11800325"><b>StyleSense: A Lightweight MobileNet-Based Framework for Real Time Personalized Fashion Recommendation</b></a> · Co-author · 96% accuracy, 0.95 weighted F1 |
 | <b>🏅 Hackathons</b> | <a href="https://github.com/adityashirsatrao007/ai-threat-detection">SentinelX</a> **1st / 600+** Hack to Future 3.0 · <a href="https://github.com/adityashirsatrao007/tracelify-sdk">Tracelify SDK</a> **1st Runner-Up / 800+** Orchathon 2K26 |
 | <b>🎖️ Open Source</b> | Merged work in dspy, Sarvam AI cookbook, hiero-sdk-python, FINOS FDC3, wingfoil, twenty |
 
@@ -104,8 +105,8 @@
 
 | Role | Org / Institute | Period | Highlights |
 |------|-----------------|--------|------------|
-| <b><a href="https://bento.me/adityashirsatrao007">Full-Stack + ML + Security — Freelance</a></b> | <i>Data/AI, Web, Design, Writing, Marketing</i> | 2023 → Now | SOC dashboards, SOAR pipelines, AI threat intel; <a href="https://github.com/search?q=author%3Aadityashirsatrao007+type%3Apr+is%3Amerged">92 merged open-source PRs</a> |
-| <b>B.Tech AI & DS — Final Year</b> | [N K Orchid College of Engineering & Technology, Solapur](https://orchidengg.ac.in/) | 2023 → 2027 | AI/DS · Full-stack, ML/Cybersecurity, automation CLI tools |
+| <b>AI & Full-Stack — Independent (freelance + open source)</b> | <i>Data/AI, web, document intelligence</i> | 2023 → Now | Ships model → eval → API → interface; <a href="https://github.com/search?q=author%3Aadityashirsatrao007+type%3Apr+is%3Amerged">96 external merged PRs</a> across 35 organisations |
+| <b>B.Tech AI & DS — Final Year</b> | [N K Orchid College of Engineering & Technology, Solapur](https://orchidengg.ac.in/) (DBATU) | 2023 → 2027 | <b>CGPA 8.3 / 10</b> · AI/DS · available Jan–Jun 2027 for a 6-month internship |
 
 
 ---
@@ -188,9 +189,21 @@
 
 ---
 
-## ✅ Merged Pull Requests — All Time (102 PRs)
+## 🧭 Selected Open-Source Contributions
 
-> Complete verified history via GitHub Search API · From **Jul 2025 → Oct 2026** · Across **59 repositories, 36 owners** — **93 of 102 PRs are external** (the other 9 are PRs to my own repos)
+These took real review cycles. The auto-generated full list is further down.
+
+| Repo | What I changed | Why it mattered |
+|------|----------------|-----------------|
+| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy/pull/10569) | Raised a clear error when a student predictor has no language model configured | Turns a silent wrong result into an actionable message |
+| [sarvamai/sarvam-ai-cookbook](https://github.com/sarvamai/sarvam-ai-cookbook/pull/187) | Made CI report validation failures on fork pull requests | Fork contributors could not see why their PR failed |
+| [hiero-ledger/hiero-sdk-python](https://github.com/hiero-ledger/hiero-sdk-python) | Unit tests for `crypto_utils`; modularised an account-creation example | Coverage on a crypto primitive, plus a readable example |
+| [finos/FDC3](https://github.com/finos/FDC3) | Converted a test suite to Jest and wired it into CI | Tests run on every PR instead of by hand |
+| [andoriyaprashant/OpSo](https://github.com/andoriyaprashant/OpSo) | 14 unit-test PRs across modal components | Raised coverage on previously untested UI state |
+
+## ✅ Full Merged Pull Request History (auto-generated)
+
+> Complete verified history via GitHub Search API · **Jul 2025 → Oct 2026** · **102 merged PRs**, **96 of them external**, across **58 repositories** and **35 owners**
 
 <!-- START_PR_LIST -->
 <details>
