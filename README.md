@@ -1,6 +1,6 @@
 # Aditya Shirsatrao
 
-**I build and evaluate machine learning systems: Indic speech, retrieval (RAG), voice agents and computer vision.**
+**I build and evaluate machine learning systems: LLM agents, retrieval (RAG), Indic speech and computer vision.**
 
 Final-year B.Tech in AI & Data Science (CGPA 8.3), Solapur, India. Looking for a 6-month **AI/ML internship, January to June 2027**. Open to relocation across India.
 
@@ -10,11 +10,12 @@ Final-year B.Tech in AI & Data Science (CGPA 8.3), Solapur, India. Looking for a
 
 | Project | What it shows | Result |
 | --- | --- | --- |
+| [**RAG knowledge assistant**](https://github.com/adityashirsatrao007/rag-knowledge-assistant) | FastAPI service with BM25 and dense retrieval, source citations and Docker. | On 1,000 SQuAD questions, hybrid search puts the right passage in the top five 94.8% of the time, against 91.1% for BM25. |
+| [**ChargeOps Agent**](https://github.com/adityashirsatrao007/chargeops-agent) | An agent that diagnoses EV charger faults through 6 MCP tools and needs human approval before it creates a work order. LangGraph, FastAPI, SQL and Docker, on synthetic data. | 22 of 24 test questions passed in one run with a 4B open model on CPU, including all 5 safety cases. |
 | [**IRIS: image provenance**](https://github.com/adityashirsatrao007/iris-2027) | Do restored photos get mistaken for AI-generated ones? ResNet-50 probe and an audit of two released detectors on 3,000 images. | 86.7% ± 1.5% accuracy over 3 seeds. The large false-positive rates in the source abstract [did not reproduce](https://github.com/adityashirsatrao007/iris-2027/blob/main/docs/RESULTS.md). |
 | [**Indic RAG evals**](https://github.com/adityashirsatrao007/indic-rag-evals) | Hindi and Marathi retrieval, scored on 240 questions from AI4Bharat's IndicQA. | Character n-grams beat BM25: Recall@1 of 0.908 against 0.829. |
 | [**Indian-language ASR benchmark**](https://github.com/adityashirsatrao007/sarvam-asr-benchmark) | WER and CER by language and domain, comparing Sarvam `saaras:v3` with Whisper small. | Hindi WER of 0.109 for Sarvam against 0.615 for Whisper; English is level at 0.079. A small sample: 16 clips. |
 | [**Voice-agent regression gate**](https://github.com/adityashirsatrao007/voice-agent-regression) | CI fails when a prompt change makes the agent worse. | A real 3B model passed only 6 of 16 scenarios; reading the failures showed made-up phone numbers and an obeyed prompt injection. |
-| [**RAG knowledge assistant**](https://github.com/adityashirsatrao007/rag-knowledge-assistant) | FastAPI service with BM25 and dense retrieval, source citations and Docker. | On 1,000 SQuAD questions, hybrid search puts the right passage in the top five 94.8% of the time, against 91.1% for BM25. |
 
 ## Open source
 
@@ -34,4 +35,4 @@ Final-year B.Tech in AI & Data Science (CGPA 8.3), Solapur, India. Looking for a
 
 ## Tools
 
-Python, PyTorch, TensorFlow, scikit-learn, Hugging Face, FastAPI, Docker, GitHub Actions, PostgreSQL, SQL, C++
+Python, PyTorch, TensorFlow, scikit-learn, Hugging Face, LangGraph, MCP, FastAPI, Docker, GitHub Actions, PostgreSQL, SQL, C++
