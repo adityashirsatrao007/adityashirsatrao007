@@ -12,10 +12,10 @@ Final-year B.Tech in AI & Data Science (CGPA 8.3), Solapur, India. Looking for a
 | --- | --- | --- |
 | [**IRIS: image provenance**](https://github.com/adityashirsatrao007/iris-2027) | Do restored photos get mistaken for AI-generated ones? ResNet-50 probe and an audit of two released detectors on 3,000 images. | 86.7% ± 1.5% accuracy over 3 seeds. The large false-positive rates in the source abstract [did not reproduce](https://github.com/adityashirsatrao007/iris-2027/blob/main/docs/RESULTS.md). |
 | [**Indic RAG evals**](https://github.com/adityashirsatrao007/indic-rag-evals) | Hindi and Marathi retrieval, scored on 240 questions from AI4Bharat's IndicQA. | Character n-grams beat BM25: Recall@1 of 0.908 against 0.829. |
-| [**Indian-language ASR benchmark**](https://github.com/adityashirsatrao007/sarvam-asr-benchmark) | WER and CER by language and domain, run live against Sarvam `saaras:v3`. | WER 0.090 on 16 Hindi and English clips. A small sample, reported as one. |
+| [**Indian-language ASR benchmark**](https://github.com/adityashirsatrao007/sarvam-asr-benchmark) | WER and CER by language and domain, comparing Sarvam `saaras:v3` with Whisper small. | Hindi WER of 0.109 for Sarvam against 0.615 for Whisper; English is level at 0.079. A small sample: 16 clips. |
 | [**Voice-agent regression gate**](https://github.com/adityashirsatrao007/voice-agent-regression) | CI fails when a prompt change makes the agent worse. | 16 scenarios and 6 gated metrics. The default backend is a mock; LangGraph and OpenAI-compatible backends are included. |
-| [**Solar panel dust detection**](https://github.com/adityashirsatrao007/solar-panel-dust-detection-xai) | EfficientNet-B2 features with an SVM, explained with Grad-CAM, SHAP and LIME. | 90.3% accuracy on 381 held-out images, 0.96 AUC. |
-| [**RAG knowledge assistant**](https://github.com/adityashirsatrao007/rag-knowledge-assistant) | FastAPI service with BM25 and dense retrieval, source citations and Docker. | Runs offline, with no API key. |
+| [**Solar panel dust detection**](https://github.com/adityashirsatrao007/solar-panel-dust-detection-xai) | EfficientNet-B2 features with an SVM, explained with Grad-CAM, SHAP and LIME. | 86.4% accuracy in 5-fold cross-validation on 3,406 images. The data contains duplicate photos, so [treat it as provisional](https://github.com/adityashirsatrao007/solar-panel-dust-detection-xai#known-data-issues). |
+| [**RAG knowledge assistant**](https://github.com/adityashirsatrao007/rag-knowledge-assistant) | FastAPI service with BM25 and dense retrieval, source citations and Docker. | On 1,000 SQuAD questions, hybrid search puts the right passage in the top five 94.8% of the time, against 91.1% for BM25. |
 
 ## Open source
 
